@@ -1,0 +1,117 @@
+---
+title: Getting Started with Trafilea
+description: Follow these steps to set up your Trafilea account, explore the dashboard, and launch your initial brand initiative quickly.
+---
+
+## Overview
+
+Trafilea empowers you to build and scale brands in women's intimates, beauty, and wellness using AI-driven analytics and proprietary tech. Start by creating an account, then configure your dashboard for optimal performance. Complete these steps in under 15 minutes to launch your first project.
+
+<Callout kind="tip">
+  Prepare your brand details like name, category (e.g., beauty), and target market (US-focused) before starting.
+</Callout>
+
+## Create Your Account
+
+Follow these steps to register and verify your Trafilea account.
+
+<Steps>
+  <Step title="Visit the Signup Page" icon="external-link">
+    Go to `https://app.trafilea.com/signup` and enter your email address.
+  </Step>
+  <Step title="Complete Registration" icon="user-plus">
+    Provide your business name, select your category (intimates, beauty, or wellness), and create a strong password.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your inbox for the verification link from `no-reply@trafilea.com` and click to activate.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to `https://app.trafilea.com/login` and sign in with your credentials.
+  </Step>
+</Steps>
+
+## Explore the Dashboard
+
+The Trafilea dashboard centralizes your brand management tools. Use these key sections to get oriented.
+
+<Columns cols={3}>
+  <Card title="Analytics Hub" icon="bar-chart-3" href="/docs/analytics">
+    Monitor real-time performance metrics for campaigns and sales.
+  </Card>
+  <Card title="Brand Studio" icon="palette" href="/docs/brand-studio">
+    Design and launch AI-optimized product pages.
+  </Card>
+  <Card title="Campaign Manager" icon="zap" href="/docs/campaigns">
+    Set up targeted ads across US platforms.
+  </Card>
+</Columns>
+
+## Initial Configuration
+
+Configure essential settings based on your setup. Choose the tab matching your primary workflow.
+
+<Tabs>
+  <Tab title="Web Dashboard" icon="globe">
+    <Steps>
+      <Step title="Set API Key" icon="key">
+        Navigate to Settings > Integrations and enter your `{API_KEY}` from the welcome email.
+      </Step>
+      <Step title="Define Brand Goals" icon="target">
+        In Brand Studio, input KPIs like `monthly_revenue_target: 50000` and audience demographics.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Mobile App" icon="smartphone">
+    Download the Trafilea app from App Store or Google Play. Sync your account and enable push notifications for analytics alerts.
+  </Tab>
+</Tabs>
+
+## Launch Your First Project
+
+Build and deploy your initial brand initiative using these steps. Integrate with sample code for automation.
+
+<Steps>
+  <Step title="Create New Project" icon="plus">
+    Click "New Project" in the dashboard, name it "Wellness Launch Q1", and select wellness category.
+  </Step>
+  <Step title="Configure Analytics" icon="settings">
+    Enable tracking with this code snippet in your site header.
+  </Step>
+  <Step title="Review and Launch" icon="rocket">
+    Preview AI-generated creatives, then hit "Launch".
+  </Step>
+</Steps>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // Add to your site <head>
+  (function(t,r,a,f,i,e){t.TrafileaObject=i;t[i]=t[i]||function(){
+  (t[i].q=t[i].q||[]).push(arguments)},t[i].l=1*new Date();e=r.createElement(a),
+  m=r.getElementsByTagName(a)[0];e.async=1;e.src=f;m.parentNode.insertBefore(e,m)
+  })(window,document,"script","https://analytics.trafilea.com/tracker.js","trf");
+  trf('init', 'YOUR_PROJECT_ID');
+  ```
+  ```python
+  # Python integration example for server-side tracking
+  import requests
+
+  def track_event(project_id, event_type, user_id):
+      payload = {
+          'project_id': project_id,
+          'event': event_type,
+          'user_id': user_id
+      }
+      response = requests.post('https://api.trafilea.com/v1/track', json=payload)
+      return response.json()
+  ```
+</CodeGroup>
+
+<Expandable title="Troubleshooting Common Issues" default-open="false">
+  - **Email not received?** Check spam folder or resend from login page.
+  - **Dashboard slow?** Clear browser cache and ensure `{API_KEY}` is valid.
+  - Contact support@trafilea.com for help.
+</Expandable>
+
+<Callout kind="success">
+  Congratulations! Your first project is live. Monitor Analytics Hub for early insights.
+</Callout>

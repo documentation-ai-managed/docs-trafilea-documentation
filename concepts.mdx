@@ -1,0 +1,122 @@
+---
+title: Core Concepts in Trafilea
+description: Dive into the foundational elements of Trafilea, including its AI-driven tools and analytics capabilities that drive brand growth.
+---
+
+## Overview
+
+Trafilea empowers you to build and scale brands in women's intimates, beauty, and wellness categories using AI, advanced analytics, and proprietary technology. You access real-time insights and automated optimizations to make informed decisions that accelerate growth in the US market.
+
+<Columns cols={2}>
+  <Card title="AI-Driven Tools" icon="brain" href="#">
+    Automate product recommendations and customer segmentation with machine learning models.
+  </Card>
+  <Card title="Analytics Dashboard" icon="bar-chart-3" href="#">
+    Track key metrics like customer lifetime value and conversion rates.
+  </Card>
+  <Card title="Scaling Engine" icon="trending-up" href="#">
+    Proprietary algorithms handle inventory, pricing, and ad spend optimization.
+  </Card>
+  <Card title="Data Insights" icon="database" href="#">
+    Leverage unified data from sales, marketing, and customer interactions.
+  </Card>
+</Columns>
+
+## AI and Analytics Integration
+
+You integrate Trafilea's AI directly into your workflows for seamless analytics. The platform combines predictive modeling with real-time data processing to forecast trends and personalize campaigns.
+
+<Tabs>
+  <Tab title="Predictive Analytics" icon="trending-up">
+    Use AI models to predict customer churn and reorder rates.
+    
+    <CodeGroup tabs="Python,JavaScript">
+      ```python
+      import requests
+
+      url = "https://api.trafilea.com/v1/predict/churn"
+      headers = {"Authorization": "Bearer YOUR_API_KEY"}
+      data = {"customer_ids": [12345, 67890]}
+
+      response = requests.post(url, json=data, headers=headers)
+      predictions = response.json()
+      print(predictions["churn_rates"])
+      ```
+      ```javascript
+      const response = await fetch('https://api.trafilea.com/v1/predict/churn', {
+        method: 'POST',
+        headers: {
+          'Authorization': 'Bearer YOUR_API_KEY',
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ customer_ids: [12345, 67890] })
+      });
+      const predictions = await response.json();
+      console.log(predictions.churn_rates);
+      ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Real-Time Dashboards" icon="activity">
+    Monitor live metrics with customizable views.
+    
+    <Callout kind="tip">
+      Connect your dashboard to external tools like Google Analytics for holistic views.
+    </Callout>
+  </Tab>
+</Tabs>
+
+## Proprietary Technology Stack
+
+Trafilea's stack includes custom ML pipelines, big data processing, and scalable cloud infrastructure. You benefit from low-latency queries and secure data handling.
+
+```mermaid
+graph TD
+    A[Your Data Sources] --> B[Ingestion Layer]
+    B --> C[AI Processing Engine]
+    C --> D[Analytics Dashboard]
+    C --> E[Optimization Algorithms]
+    D --> F[Actionable Insights]
+    E --> G[Automated Scaling]
+```
+
+<Expandable title="Advanced Stack Details" default-open="false">
+
+  The stack uses Apache Kafka for streaming, TensorFlow for ML, and AWS for hosting. You configure integrations via the admin panel.
+
+</Expandable>
+
+## Brand Scaling Fundamentals
+
+Scale your brand methodically with Trafilea's guided processes. Follow these steps to expand from launch to multi-million revenue.
+
+<Steps>
+  <Step title="Validate Market Fit" icon="search">
+    Analyze category trends and competitor data.
+  </Step>
+  <Step title="Optimize Inventory" icon="package">
+    Use AI forecasts to maintain stock levels.
+  </Step>
+  <Step title="Launch Campaigns" icon="zap">
+    Deploy targeted ads with dynamic bidding.
+  </Step>
+  <Step title="Iterate with Data" icon="refresh-cw">
+    Review performance weekly and adjust.
+  </Step>
+</Steps>
+
+## Data-Driven Decision Making
+
+Base every decision on quantifiable metrics. Trafilea provides unified KPIs across categories.
+
+| Metric | Description | Target Benchmark |
+|--------|-------------|------------------|
+| CLV | Customer Lifetime Value | `{> $150}` per customer |
+| CAC | Customer Acquisition Cost | `{< $30}` |
+| ROAS | Return on Ad Spend | `{> 4x}` |
+| Retention Rate | Repeat Purchase Rate | `{> 25%}` monthly |
+
+<Callout kind="info">
+  Export data via CSV or integrate with BI tools like Tableau for deeper analysis.
+</Callout>
+
+Master these concepts to unlock Trafilea's full potential for your brand.

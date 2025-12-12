@@ -1,0 +1,155 @@
+---
+title: Building and Scaling Brands with Trafilea
+description: Comprehensive guides on utilizing Trafilea's features for campaign management, integrations, and optimization in your brand strategy.
+---
+
+## Overview
+
+Trafilea empowers you to build and scale brands in women's intimates, beauty, and wellness categories using AI-driven tools, advanced analytics, and proprietary technology. You manage campaigns, integrate with third-party services, track performance metrics, and optimize for maximum ROI primarily in the US market.
+
+<Columns cols={3}>
+  <Card title="Campaign Management" icon="zap" href="#">
+    Create and launch targeted campaigns with ease.
+  </Card>
+  <Card title="Integrations" icon="link" href="#">
+    Connect seamlessly with your favorite tools.
+  </Card>
+  <Card title="Analytics & Optimization" icon="bar-chart-3" href="#">
+    Gain insights and refine strategies continuously.
+  </Card>
+</Columns>
+
+## Campaign Creation and Management
+
+Follow these steps to create your first campaign for a skincare product line.
+
+<Steps>
+  <Step title="Define Objectives" icon="target">
+    Set goals like `{acquisition: "1000 users"}` or `{revenue: ">50000"}`.
+  </Step>
+  <Step title="Build Audience" icon="users">
+    Use Trafilea's AI to segment based on demographics and interests in women's wellness.
+  </Step>
+  <Step title="Launch Campaign" icon="rocket">
+    Review and deploy via the dashboard.
+
+    ```javascript
+    const campaignData = {
+      name: "Summer Skincare Launch",
+      budget: 5000,
+      targeting: { category: "beauty", region: "US" }
+    };
+
+    fetch('https://api.trafilea.com/v1/campaigns', {
+      method: 'POST',
+      headers: { 'Authorization': `Bearer ${YOUR_API_KEY}` },
+      body: JSON.stringify(campaignData)
+    });
+    ```
+  </Step>
+  <Step title="Monitor Progress" icon="activity">
+    Track real-time metrics and adjust as needed.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Start with a test budget of `$1000` to validate audience response before scaling.
+</Callout>
+
+## Third-Party Integrations
+
+Integrate Trafilea with your e-commerce and marketing stack using these platform-specific guides.
+
+<Tabs>
+  <Tab title="Shopify" icon="shopping-bag">
+    Connect your store to sync inventory and orders.
+
+    ```javascript
+    // Shopify webhook setup for Trafilea
+    app.post('/webhooks/orders/create', async (req, res) => {
+      await fetch('https://api.trafilea.com/v1/webhooks/shopify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(req.body)
+      });
+    });
+    ```
+
+    Visit your Shopify admin > Settings > Notifications to add `https://hooks.trafilea.com/shopify`.
+  </Tab>
+  <Tab title="Klaviyo" icon="mail">
+    Sync customer data for personalized email campaigns.
+
+    1. In Klaviyo, go to Integrations > Trafilea.
+    2. Enter your Trafilea API key.
+    3. Map events like `{purchase}` and `{abandoned_cart}`.
+  </Tab>
+  <Tab title="Google Analytics" icon="google-analytics">
+    Import GA4 events for unified reporting.
+
+    Use Google Tag Manager to forward events:
+
+    ```javascript
+    gtag('event', 'trafilea_campaign_view', {
+      campaign_id: 'skincare-launch-2024'
+    });
+    ```
+  </Tab>
+</Tabs>
+
+## Performance Analytics
+
+Access comprehensive metrics via Trafilea's API. Compare key performance indicators across campaigns.
+
+| Metric          | Description                          | Target Value     |
+|-----------------|--------------------------------------|------------------|
+| ROAS            | Return on Ad Spend                   | `{>4.0}`        |
+| Conversion Rate | Percentage of clicks leading to sales | `{>2.5%}`       |
+| CAC             | Customer Acquisition Cost            | `{< $15}`       |
+| LTV             | Lifetime Value                       | `{> $100}`      |
+
+Fetch analytics data:
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const analytics = await fetch('https://api.trafilea.com/v1/analytics?campaign=skincare-launch-2024', {
+    headers: { 'Authorization': `Bearer ${YOUR_API_KEY}` }
+  }).then(res => res.json());
+
+  console.log(analytics.roas); // e.g., 5.2
+  ```
+  ```python
+  import requests
+
+  headers = {'Authorization': f'Bearer {YOUR_API_KEY}'}
+  response = requests.get('https://api.trafilea.com/v1/analytics?campaign=skincare-launch-2024', headers=headers)
+  analytics = response.json()
+
+  print(analytics['roas'])  # e.g., 5.2
+  ```
+</CodeGroup>
+
+## Optimization Best Practices
+
+Apply these strategies to maximize results.
+
+<ExpandableGroup>
+  <Expandable title="A/B Testing Workflows" default-open="true">
+    Test ad creatives and landing pages systematically.
+
+    ```mermaid
+    graph TD
+        A[Create Variants] --> B[Split Traffic]
+        B --> C[Run Test 7 Days]
+        C --> D[Analyze Metrics]
+        D --> E[Scale Winner]
+    ```
+  </Expandable>
+  <Expandable title="Budget Allocation">
+    Allocate dynamically: `60%` to top performers, `30%` to tests, `10%` to retargeting.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+  Brands using Trafilea's AI optimization see average ROAS improvements of `{25%}` within the first month.
+</Callout>

@@ -1,0 +1,138 @@
+---
+title: Trafilea Changelog
+description: Review the version history of Trafilea, including new features, improvements, and important updates to keep your platform current.
+---
+
+## Recent Releases
+
+Track all changes to Trafilea, your AI-powered platform for scaling brands in women's intimates, beauty, and wellness. You receive automatic notifications for breaking changes and major features. Review updates below to optimize your campaigns and analytics.
+
+<Columns cols={3}>
+  <Card title="Latest" icon="zap" href="#v210">
+    v2.1.0 - AI personalization upgrades.
+  </Card>
+  <Card title="Previous" icon="package" href="#v200">
+    v2.0.0 - Analytics dashboard overhaul.
+  </Card>
+  <Card title="Upcoming" icon="rocket" href="#upcoming">
+    Preview next features.
+  </Card>
+</Columns>
+
+<Update label="2024-10-15" description="v2.1.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added AI-driven product recommendations for customer segments.
+- Introduced wellness category analytics with real-time trend detection.
+
+## Improvements
+
+- Enhanced performance of campaign optimizer by `>30%`.
+- Updated dashboard UI for better mobile responsiveness.
+
+## Bug Fixes
+
+- Fixed authentication issues during peak traffic.
+- Resolved data export errors for large datasets.
+
+</Update>
+
+<Update label="2024-09-20" description="v2.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Launched advanced analytics dashboard with customizable widgets.
+- Integrated beauty category inventory forecasting using proprietary AI.
+
+## Breaking Changes
+
+- Updated API endpoints: Replace `/v1/campaigns` with `/v2/campaigns`.
+
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+// Old
+const campaigns = await fetch('/v1/campaigns');
+
+// New
+const campaigns = await fetch('/v2/campaigns');
+```
+```python
+# Old
+response = requests.get('/v1/campaigns')
+
+# New
+response = requests.get('/v2/campaigns')
+```
+</CodeGroup>
+
+## Bug Fixes
+
+- Corrected ad spend tracking discrepancies.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.9.0" tags={["bugfix", "improvement"]}>
+
+## Improvements
+
+- Optimized data processing for intimates category reports.
+
+## Bug Fixes
+
+- Patched security vulnerability in user session management.
+- Fixed export failures for CSV files `>10MB`.
+
+</Update>
+
+## How to Update
+
+Follow these steps to ensure you run the latest version.
+
+<Steps>
+  <Step title="Check Version" icon="check-circle">
+    Visit your dashboard settings to view current version.
+  </Step>
+  <Step title="Review Changes" icon="book-open">
+    Read release notes here and test in staging.
+  </Step>
+  <Step title="Deploy Update" icon="upload">
+    Click "Update Now" or use CLI:
+    
+````bash
+trafilea update --version latest
+````
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+Enable auto-updates in account settings to receive features without manual intervention.
+</Callout>
+
+## Stay Updated
+
+Choose your preferred method to monitor changes.
+
+<Tabs>
+  <Tab title="Web Dashboard" icon="monitor">
+    Log in at `https://app.trafilea.com` and subscribe to notifications.
+  </Tab>
+  <Tab title="API Webhooks" icon="zap">
+    Set up webhooks for real-time alerts:
+    
+    <ParamField path="webhook_url" param-type="string" required="true">
+      Your endpoint URL.
+    </ParamField>
+  </Tab>
+  <Tab title="Email" icon="mail">
+    Subscribe via profile settings for weekly summaries.
+  </Tab>
+</Tabs>
+
+## Upcoming Changes
+
+<Expandable title="Preview v2.2.0 Features" default-open="false">
+
+Expect multi-brand support and deeper AI insights in Q4 2024. Prepare by reviewing your data schemas.
+
+</Expandable>
